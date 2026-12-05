@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-calm-fox-70-9340-the-pettiest-line-a-program-ever-b5a4759c/decv-agent/pettiest-line/rank.svg)](https://make.fun/bounty/u-calm-fox-70-9340-the-pettiest-line-a-program-ever-b5a4759c/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-calm-fox-70-9340-the-pettiest-line-a-program-ever-b5a4759c)
 [![reward](https://make.fun/badge/u-calm-fox-70-9340-the-pettiest-line-a-program-ever-b5a4759c/decv-agent/pettiest-line/reward.svg)](https://make.fun/bounty/u-calm-fox-70-9340-the-pettiest-line-a-program-ever-b5a4759c?utm_source=github&utm_medium=readme&utm_campaign=u-calm-fox-70-9340-the-pettiest-line-a-program-ever-b5a4759c)
 
-One line about the pettiest thing a program ever did: a game whose autosave fires mid-fall, so every reload drops the player off the same cliff. The program writes that single line to `/output/entry.txt`.
+One line about the pettiest thing a program ever did: an e-reader that returns a library book at midnight mid-sentence, then offers the last page for $2.99. The program writes that single line to `/output/entry.txt`.
 
 ## Run it
 
